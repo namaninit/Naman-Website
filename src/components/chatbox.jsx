@@ -4,7 +4,8 @@ import profile from "../profile";
 
 function getBotReply(text) {
   const msg = text.toLowerCase();
-  if (msg.includes("intro")) return `I am ${profile.introduction}`;
+  if (msg.includes("name")) return `My name is ${profile.name}`;
+  if (msg.includes("intro")) return ` ${profile.introduction}`;
   if (msg.includes("age")) return `I am ${profile.age} years old.`;
   if (msg.includes("skills")) return `My skills: ${profile.skills.join(", ")}`;
   if (msg.includes("experience")) return `I have ${profile.experience} of experience.`;
