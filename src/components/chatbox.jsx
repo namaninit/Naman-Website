@@ -12,7 +12,7 @@ function getBotReply(text) {
   if (msg.includes("resume")) return `Here’s my resume: ${profile.resume}`;
   if (msg.includes("jobtitle")) return `My current job title: ${profile.jobtitle}`;
   if (msg.includes("hobbies")) return ` My hobbies: ${profile.hobbies}`;
-  return "Sorry, I didn’t understand. Try asking about introduction , my age, my jobtitle, skills, resume , hobbies and etc";
+  return "Sorry, I didn’t understand. Try asking about introduction , my age, my jobtitle, skills, resume , hobbies";
 }
 
 export default function ChatBot() {
@@ -36,7 +36,7 @@ export default function ChatBot() {
   return (
     <div className={`chatbot ${open ? "open" : "closed"}`}>
       <div className="chatbot-header" onClick={() => setOpen(!open)}>
-        <strong>AI Info Bot</strong> <button>{open ? "−" : "+"}</button>
+        <strong>Info Bot</strong> <button>{open ? "−" : "+"}</button>
       </div>
       {open && (
         <div className="chatbot-body">
